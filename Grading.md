@@ -7,8 +7,8 @@
 - [ ] 3. Appropriately layered architecture. Motivate!
 - [ ] 4. Javadoc comments (or corresponding in other pro- gramming language) for all public definitions.
 ### Security
-- [ ] 5. Authentication
-- [ ] 6. Authorization
+- [x] 5. Authentication
+- [x] 6. Authorization
 ### Transactions
 - [ ] 10. Motivate when and how transactions begin and end...
 ### Error Handling
