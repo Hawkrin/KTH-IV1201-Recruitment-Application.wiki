@@ -1,37 +1,37 @@
 ## The list of all tasks marked X in the Mandatory column.
 ## Functional Requirements.([Task-grade](https://canvas.kth.se/courses/37654/files/6155511?wrap=1))
 ### Functionality
-- [ ] 1
+- [ ] 1. The following use cases must be implemented...
 ### Robustness
-- [ ] 2
-- [ ] 3
-- [ ] 4
+- [ ] 2. Flexible, easily understood code,...
+- [ ] 3. Appropriately layered architecture. Motivate!
+- [ ] 4. Javadoc comments (or corresponding in other pro- gramming language) for all public definitions.
 ### Security
 - [ ] 5. Authentication
 - [ ] 6. Authorization
 ### Transactions
-- [ ] 10
+- [ ] 10. Motivate when and how transactions begin and end...
 ### Error Handling
-- [ ] 12
+- [ ] 12. You’re required to handle all kinds of errors...
 ### Process
-- [ ] 15
-- [ ] 16
+- [ ] 15. Frequent integrations...
+- [ ] 16. Use a build tool, like Maven. Ant isn’t accepted.
 ### Handover
-- [ ] 18
-- [ ] 19
+- [ ] 18. The application is live on a cloud platform...
+- [ ] 19. The source code is available in a public Git repository...
 ### Requirements on the View
-- [ ] 22
+- [ ] 22. All server-side functionality used in solutions to tasks in this list must have a browser view...
 ### Persistence
-- [ ] 25
+- [ ] 25. Data Migration This task refers to section three in application-description.pdf...
 ## Non-Functional Requirements
-- [x] 30
+- [x] 30. Since this is a course concerning architectural deci- sions, you’re required to maintain a log of all ar- chitectural decisions you take.
 ### Reporting, Cont’d
-- [ ] 31
-- [ ] 32
-- [ ] 33
-- [ ] 34
+- [ ] 31. Individual Report All group members shall submit an individual report in Canvas, before each of the three report meetings...
+- [ ] 32. First Report No later than February 10, 2023 (book reporting time in Canvas)...
+- [ ] 33. Second Report No later than February 24, 2023 (book reporting time in Canvas)...
+- [ ] 34. Final Report Performed no later than Mars 10, 2023 (book reporting time in Canvas)...
 ### Reporting, Cont’d
-- [ ] 35
+- [ ] 35. Final Individual Written Report Submitted in Canvas no later than Mars 19, 2023...
 
 
 
