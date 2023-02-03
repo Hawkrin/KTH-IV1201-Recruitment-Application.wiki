@@ -5,9 +5,8 @@ Welcome to the KTH-IV1201-Recruitment-Application wiki!
 
 * ### We using:
    * Server-Side Rendering
-   * [`MongoDB `](https://www.mongodb.com) for a web application.
-   * `Mongoose` is a `Node.js-based Object Data Modeling (ODM) library for MongoDB.
-   * Framework `Express.js`  is a back end web application framework for building RESTful APIs with `Node.js`.
+   * [`PostgreSQL`](https://www.postgresql.org) for a web application.
+   * Framework [`Express.js`](https://expressjs.com) is a back end web application framework for building RESTful APIs with `Node.js`.
    * `Firebase` to hosting
    * Language `javascript `
 * ### Architecture pattern:
