@@ -6,9 +6,9 @@ Welcome to the KTH-IV1201-Recruitment-Application wiki!
 * ### We using:
    * Server-Side Rendering
    * [`PostgreSQL`](https://www.postgresql.org) for a web application.
-   * Framework [`Express.js`](https://expressjs.com) is a back end web application framework for building RESTful APIs with `Node.js`.
-   * `Firebase` to hosting
-   * Language `javascript `
+   * Framework [`Express.js`](https://expressjs.com) is a back end web application framework for building RESTful APIs with [`Node.js`](https://nodejs.org/en/).
+   * [`Firebase`](https://firebase.google.com/docs/hosting) to hosting
+   * Language [`javascript`](https://www.javascript.com)
 * ### Architecture pattern:
    * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) 
 * ### Build tool:
