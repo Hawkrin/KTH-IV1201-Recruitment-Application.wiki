@@ -54,3 +54,7 @@ And here you can see a structure.
 ```
 #<issue-number>: <categories>: <Text>
 ```
+
+## Git Strategy with GitHub Desktop
+-
+
