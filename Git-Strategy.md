@@ -56,5 +56,23 @@ And here you can see a structure.
 ```
 
 ## Git Strategy with GitHub Desktop
--
+<a> 
+  <img src="https://github.com/Hawkrin/KTH-IV1201-Recruitment-Application/blob/main/Git%20Strategy/1.png" width="950" height="550"/> 
+  </a>
+<a> 
+  <img src="https://github.com/Hawkrin/KTH-IV1201-Recruitment-Application/blob/main/Git%20Strategy/2.png" width="950" height="550"/> 
+</a>
+<a> 
+  <img src="https://github.com/Hawkrin/KTH-IV1201-Recruitment-Application/blob/main/Git%20Strategy/3.png" width="950" height="550"/> 
+</a>
+<a> 
+  <img src="https://github.com/Hawkrin/KTH-IV1201-Recruitment-Application/blob/main/Git%20Strategy/4.png" width="950" height="550"/> 
+</a>
+<a> 
+  <img src="https://github.com/Hawkrin/KTH-IV1201-Recruitment-Application/blob/main/Git%20Strategy/5.png" width="950" height="550"/> 
+</a>
+<a> 
+  <img src="https://github.com/Hawkrin/KTH-IV1201-Recruitment-Application/blob/main/Git%20Strategy/6.png" width="950" height="550"/> 
+</a>
+
 
