@@ -13,3 +13,5 @@ Welcome to the KTH-IV1201-Recruitment-Application wiki!
    * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) 
 * ### Build tool:
    * [`GitHub`](https://github.com/Hawkrin/KTH-IV1201-Recruitment-Application) 
+* ### Mockup:
+   * [`Lucidchart`](https://lucid.app/lucidchart/309115e0-d378-4284-8d9e-af3f1bf928fb/edit?viewport_loc=-361%2C-105%2C4054%2C1966%2C0_0&invitationId=inv_5acebffc-aff1-4ffe-96cd-8dfeca725c93) 
