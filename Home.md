@@ -14,6 +14,7 @@
    * MVC with extra folders for util, assets and routing.
        * Model - Sequelize models
        * View - html files written via EJS framework
+       * Partials - EJS files which are used by other EJS files.
        * Controller - functions which manipulates the data from the models
        * Routing - All get/post requests
        * Util - extra “helper files”
