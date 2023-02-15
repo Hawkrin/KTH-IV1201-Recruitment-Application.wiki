@@ -1,4 +1,4 @@
-Welcome to the KTH-IV1201-Recruitment-Application wiki!
+> Welcome to the KTH-IV1201-Recruitment-Application wiki!
 
 # Architectural decisions (Project group 1):
   ## Project group 1 take decisions to use `Version 1` and our decisions to use in this Application: 
@@ -12,7 +12,7 @@ Welcome to the KTH-IV1201-Recruitment-Application wiki!
 * ### Architecture pattern:
    * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) 
    * MVC with extra folders for util, assets and routing.
-      ** Model - Sequelize models
+  > Model - Sequelize models
   View - html files written via EJS framework
   Controller - functions which manipulates the data from the models
   Routing - All get/post requests
