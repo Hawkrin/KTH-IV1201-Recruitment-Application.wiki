@@ -12,15 +12,17 @@
 * ### Architecture pattern:
    * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) 
    * MVC with extra folders for util, assets and routing.
-  > Model - Sequelize models
-  View - html files written via EJS framework
-  Controller - functions which manipulates the data from the models
-  Routing - All get/post requests
- Util - extra “helper files”
- Assets - CSS files used by the EJS files.
-Middleware - external middleware files, such as JWT config
- index.js - main application file
-*db.js - database connection file
+       * Model - Sequelize models
+       * View - html files written via EJS framework
+       * Controller - functions which manipulates the data from the models
+       * Routing - All get/post requests
+       * Util - extra “helper files”
+       * Assets - CSS files used by the EJS files.
+       * Middleware - external middleware files, such as JWT config
+       * Lang - language files for internatialization
+       * index.js - main application file
+       * db.js - database connection file
+       * varius .log files.
 
 * ### Build tool:
    * [`GitHub`](https://github.com/Hawkrin/KTH-IV1201-Recruitment-Application) 
