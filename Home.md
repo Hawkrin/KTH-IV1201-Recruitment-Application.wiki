@@ -25,6 +25,19 @@
        * db.js - database connection file
        * varius .log files.
 
+* ### Dependencies:
+* bcrypt - hashing the passwords via salts
+* connect-flash - sending messages such as error-messages to the view files
+* dotenv - for secure connections
+* lodash - special utility functions
+* memory store, express-session, cookie-parser - used for storing variables in sessions.
+* pg, pg-hstore - used for Sequelize connection to postgres.
+* validator - used for validating in the integration layer.
+* validator-express - used for validating in the view layer.
+* ejs - engine for writing html files which works with javaScript.
+* winston - tool for writing logs.
+
+
 * ### Build tool:
    * [`GitHub`](https://github.com/Hawkrin/KTH-IV1201-Recruitment-Application) 
 * ### Mockup:
