@@ -7,8 +7,35 @@ Authorization is done with the help of JWT. It's implemented as a middleware fun
 The applicationt got a middleware function that handles logging with help of the framework Winston. In total there
 are 5 logs being written:
 
-error.log -> logging the errors messages happening in the application
-info.log -> logging all requests and queries being handled.
-warn.log -> logs if a user tries to login to many times from the same IP, this is due to hacking prevention.
-fake_mail.log -> imitates a mail which is used for reseting a forgotten password
-combined.log -> combines all of the above mentioned logs
+* error.log -> logging the errors messages happening in the application
+* info.log -> logging all requests and queries being handled.
+* warn.log -> logs if a user tries to login to many times from the same IP, this is due to hacking prevention.
+* fake_mail.log -> imitates a mail which is used for reseting a forgotten password
+* combined.log -> combines all of the above mentioned logs
+
+# Javadoc
+
+Javadoc comments are written for all functions. They are to describe briefly what the functionality is as well as stating what type of parameters are taken in as input.
+
+# Password Encryption
+
+The passwords are being encrypted with the help of the dependency bcrypt. All new users passwords are encrypted upon registration and all the old users password in the database have also been encrypted for safety.
+
+# Transactions
+
+Each transaction being made are illustrated via the help of sequalize transaction tools. It can also be seen in the console and logs.
+
+# Internationalization and localization of web pages
+
+There's a folder called lang which contains a template for implementing new languages. Currently to viable languages are available(English and Swedish). The language files are saved as JSON.
+
+#Server-side validation of data entered in HTML forms.
+
+This is done with the help of express-validator and can be seen in all route files together with the EJS files.
+
+
+
+
+
+
+
