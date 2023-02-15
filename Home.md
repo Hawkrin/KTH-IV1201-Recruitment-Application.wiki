@@ -26,16 +26,18 @@
        * varius .log files.
 
 * ### Dependencies:
-* bcrypt - hashing the passwords via salts
-* connect-flash - sending messages such as error-messages to the view files
-* dotenv - for secure connections
-* lodash - special utility functions
-* memory store, express-session, cookie-parser - used for storing variables in sessions.
-* pg, pg-hstore - used for Sequelize connection to postgres.
-* validator - used for validating in the integration layer.
-* validator-express - used for validating in the view layer.
-* ejs - engine for writing html files which works with javaScript.
-* winston - tool for writing logs.
+  * A list of various dependencies used in the project:
+     * bcrypt - hashing the passwords via salts
+     * connect-flash - sending messages such as error-messages to the view files
+     * dotenv - for secure connections
+     * lodash - special utility functions
+     * memory store, express-session, cookie-parser - used for storing variables in sessions.
+     * pg, pg-hstore - used for Sequelize connection to postgres.
+     * validator - used for validating in the integration layer.
+     * validator-express - used for validating in the view layer.
+     * ejs - engine for writing html files which works with javaScript.
+     * winston - tool for writing logs.
+     * sequelize - ORM for connection to a Postgres database
 
 
 * ### Build tool:
