@@ -29,9 +29,23 @@ Each transaction being made are illustrated via the help of sequalize transactio
 
 There's a folder called lang which contains a template for implementing new languages. Currently to viable languages are available(English and Swedish). The language files are saved as JSON.
 
-#Server-side validation of data entered in HTML forms.
+# Server-side validation of data entered in HTML forms.
 
 This is done with the help of express-validator and can be seen in all route files together with the EJS files.
+
+# Views consist of different parts
+
+A header is visible from all routes and it's implemented as a EJS partial.
+
+# Data Migration
+
+Not implemented yet.
+
+# Validation in the integration layer
+
+This is done with the help of validator. We both validate the type of data that we transfer but also if the data required for certain operations exist in the database.
+
+
 
 
 
