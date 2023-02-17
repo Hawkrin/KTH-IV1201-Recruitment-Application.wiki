@@ -33,6 +33,10 @@ Each transaction being made are illustrated via the help of sequalize transactio
 
 There's a folder called lang which contains a template for implementing new languages. Currently to viable languages are available(English and Swedish). The language files are saved as JSON.
 
+# Internationalization and localization of database
+
+There's a table added to the database called translation which holds the English and Swedish version of the Competence names. And when the language change happen on the web pages it also happens in the database, so the fetched data is in the appropriate language.
+
 # Server-side validation of data entered in HTML forms.
 
 This is done with the help of express-validator and can be seen in all route files together with the EJS files.
