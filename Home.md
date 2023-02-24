@@ -9,6 +9,7 @@
    * Framework [`Express.js`](https://expressjs.com) is a back end web application framework for building RESTful APIs with [`Node.js`](https://nodejs.org/en/).
    * [`Firebase`](https://firebase.google.com/docs/hosting) to hosting
    * Language [`javascript`](https://www.javascript.com)
+   * Brows `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110` 
 * ### Architecture pattern:
    * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) 
    * MVC with extra folders for util, assets and routing.
