@@ -1,0 +1,1 @@
+Entity Relationship Diagram crate with `DBeaver` tool
