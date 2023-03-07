@@ -7,8 +7,7 @@
    * Our web application is built using [`PostgreSQL`](https://www.postgresql.org/) as a reliable and efficient database solution, with [`server-side rendering`](https://www.geeksforgeeks.org/node-js-server-side-rendering-ssr-using-ejs/) for optimal performance.
    * The backend of our application is powered by [`Express.js`](https://expressjs.com), a robust framework designed specifically for [`Node.js`](https://nodejs.org/en/).
    * For seamless deployment and hosting, we have chosen [`Heroku`](https://www.heroku.com/what) as our preferred platform.
-   * Language [`javascript`](https://www.javascript.com)
-   * Our application is built using JavaScript and is fully compatible with a range of modern web browsers, including `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110`.
+   * Our application is built using [`javascript`](https://www.javascript.com) and is fully compatible with a range of modern web browsers, including `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110`.
 * ### Architecture pattern:
   
    * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) with extra folders for util, assets and routing.
