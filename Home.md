@@ -11,8 +11,8 @@
    * Language [`javascript`](https://www.javascript.com)
    * Brows `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110` 
 * ### Architecture pattern:
-   * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) 
-   * MVC with extra folders for util, assets and routing.
+  
+   * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) with extra folders for util, assets and routing.
        * Model - Sequelize models
        * View - html files written via EJS framework
        * Partials - EJS files which are used by other EJS files.
