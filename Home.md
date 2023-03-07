@@ -4,7 +4,7 @@
   ## Project group 1 take decisions to use `Version 1` and our decisions to use in this Application: 
 
 * ### We using:
-   * Our web application is built using [`PostgreSQL`](https://www.postgresql.org/) as a reliable and efficient database solution, with `server-side rendering` for optimal performance.
+   * Our web application is built using [`PostgreSQL`](https://www.postgresql.org/) as a reliable and efficient database solution, with [`server-side rendering`](https://www.geeksforgeeks.org/node-js-server-side-rendering-ssr-using-ejs/) for optimal performance.
    * The backend of our application is powered by [`Express.js`](https://expressjs.com), a robust framework designed specifically for [`Node.js`](https://nodejs.org/en/).
    * For seamless deployment and hosting, we have chosen [`Heroku`](https://www.heroku.com/what) as our preferred platform.
    * Language [`javascript`](https://www.javascript.com)
