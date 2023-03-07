@@ -4,12 +4,12 @@
   ## Project group 1 take decisions to use `Version 1` and our decisions to use in this Application: 
 
 * ### We using:
-   * Server-Side Rendering
-   * [`PostgreSQL`](https://www.postgresql.org) for a web application.
-   * Framework [`Express.js`](https://expressjs.com) is a back end web application framework for [`Node.js`](https://nodejs.org/en/).
-   * [`Heroku`](https://firebase.google.com/docs/hosting) For hosting and deploying the app
+   * Our web application is built using [`PostgreSQL`] as a reliable and efficient database solution, with [`server-side rendering`] for optimal performance.
+   * The backend of our application is powered by [`Express.js`](https://expressjs.com), a robust framework designed specifically for [`Node.js`](https://nodejs.org/en/).
+   * For seamless deployment and hosting, we have chosen [`Heroku`] as our preferred platform.
    * Language [`javascript`](https://www.javascript.com)
-   * Browsers: `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110` 
+   * Our application is built using JavaScript and is fully compatible with a range of modern web browsers, including `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110`.
+Browsers: `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110` 
 * ### Architecture pattern:
   
    * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) with extra folders for util, assets and routing.
