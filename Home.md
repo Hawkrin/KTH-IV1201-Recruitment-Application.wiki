@@ -9,7 +9,6 @@
    * For seamless deployment and hosting, we have chosen [`Heroku`] as our preferred platform.
    * Language [`javascript`](https://www.javascript.com)
    * Our application is built using JavaScript and is fully compatible with a range of modern web browsers, including `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110`.
-Browsers: `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110` 
 * ### Architecture pattern:
   
    * `MVC` [Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) with extra folders for util, assets and routing.
