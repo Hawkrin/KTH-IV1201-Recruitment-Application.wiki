@@ -7,7 +7,7 @@
    * Server-Side Rendering
    * [`PostgreSQL`](https://www.postgresql.org) for a web application.
    * Framework [`Express.js`](https://expressjs.com) is a back end web application framework for [`Node.js`](https://nodejs.org/en/).
-   * [`Firebase`](https://firebase.google.com/docs/hosting) to hosting
+   * [`Heroku`](https://firebase.google.com/docs/hosting) For hosting the app
    * Language [`javascript`](https://www.javascript.com)
    * Brows `Chrome 110`, `Safari 16.3`, `Edge 110` and `firefox 110` 
 * ### Architecture pattern:
