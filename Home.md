@@ -39,6 +39,7 @@
      * ejs - engine for writing html files which works with javaScript.
      * winston - tool for writing logs.
      * sequelize - ORM for connection to a Postgres database
+     * nodemon- used for running app localy
 
 
 * ### Build tool:
