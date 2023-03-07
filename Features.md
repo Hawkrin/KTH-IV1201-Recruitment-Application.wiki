@@ -45,10 +45,6 @@ This is done with the help of express-validator and can be seen in all route fil
 
 A header is visible from all routes and it's implemented as a EJS partial.
 
-# Data Migration
-
-Not implemented yet.
-
 # Validation in the integration layer
 
 This is done with the help of validator. We both validate the type of data that we transfer but also if the data required for certain operations exist in the database.
