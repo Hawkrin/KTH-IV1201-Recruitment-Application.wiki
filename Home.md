@@ -22,9 +22,9 @@
        * Assets - CSS files used by the EJS files.
        * Middleware - external middleware files, such as JWT config
        * Lang - language files for internatialization
+       * Logs - folder for various logs
        * index.js - main application file
        * db.js - database connection file
-       * varius .log files.
 
 * ### Dependencies:
   * A list of various dependencies used in the project:
